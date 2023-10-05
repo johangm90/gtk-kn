@@ -16,7 +16,9 @@
 #
 
 apt-get --quiet update --yes
+apt-get --quiet upgrade --yes
 apt-get --quiet install --yes \
+  apt-utils\
   openjdk-17-jdk \
   python3-pip \
   gcc-multilib \
